@@ -84,5 +84,9 @@
       "eslint --fix",
       "vitest run related --passWithNoTests"
     ]
+  },
+  "dependencies": {
+    "@stackblitz/sdk": "^1.9.0",
+    "tslib": "^2.8.1"
   }
 }
